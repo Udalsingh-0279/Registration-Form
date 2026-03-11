@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration form</title>
+</head>
+<body>
+    <h1> *REGISTRATION FORM*</h1>
+    <form action="php" method="post">
+        <label for="1name">First name:</label>
+        <input type="text" name="firstname" id="1name">
+        <label for="2name">Last name:</label>
+        <input type="text" name="lastname" id="2name">
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+        <br>
+        <label for="telno">Phone number:</label>
+        <input type="tel" name="phone" id="telno" maxlength="10">
+        <br>
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password">
+        <br>
+        <label for="gender">Gender:</label>
+        <input type="radio" name="gender" id="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female">
+        <label for="female">Female</label>
+        <br>
+        <label for="skills">Skills:</label>
+        <input type="checkbox" name="skills" id="HTML">
+        <label for="HTML">HTML</label>
+        <input type="checkbox" name="skills" id="CSS">
+        <label for="CSS">CSS</label>
+        <input type="checkbox" name="skills" id="C">
+        <label for="C">C</label>
+        <input type="checkbox" name="skills" id="CPP">
+        <label for="CPP">CPP</label>
+        <br>
+        <label for="dob">Date Of Birth:</label>
+        <input type="date" name="dob" id="dob">
+        <br>
+        <label for="adhar" >Adhar Card:</label>
+        <input type="file" name="adharcard" id="adhar">
+        <br>
+        <label for="country">Country:</label>
+        <select>
+            <option value="india" >India</option>
+            <option value="nepal">Nepal</option>
+            <option value="bhutan">Bhutan</option>
+            <option value="srilanka">Sri Lanka</option>
+            <option value="maldives">Maldives</option>
+        </select>
+        <br>
+        <br>
+
+        <label for="comment" >Comment:</label>
+        <input type="text" name="comment" id="comment">
+        <br>
+        <input type="button" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
